@@ -1,7 +1,7 @@
 {
   "name": "viz-sunburst-marketplace",
   "version": "1.0.3",
-  "main": "sunburst.js",
+  "main": "dist/bundle.js",
   "repository": "git@github.com:looker/viz-sunburst-marketplace.git",
   "author": "",
   "license": "MIT",
